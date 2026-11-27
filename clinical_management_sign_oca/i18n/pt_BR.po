@@ -1,0 +1,87 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* clinical_management_sign_oca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:41+0000\n"
+"PO-Revision-Date: 2026-11-27 15:45+0000\n"
+"Last-Translator: Rodrigo A. Madureira <rodrigomadu85@gmail.com>\n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: clinical_management_sign_oca
+#: model_terms:ir.ui.view,arch_db:clinical_management_sign_oca.clinical_report_view_form_sign
+msgid "Assinar"
+msgstr "Assinar"
+
+#. module: clinical_management_sign_oca
+#: model:ir.model,name:clinical_management_sign_oca.model_hospital_clinical_report
+#: model:ir.model.fields,field_description:clinical_management_sign_oca.field_sign_oca_request__clinical_report_id
+msgid "Clinical Report"
+msgstr "Relatório Clínico"
+
+#. module: clinical_management_sign_oca
+#. odoo-python
+#: code:addons/clinical_management_sign_oca/models/clinical_report.py:0
+msgid "Please set the professional responsible for the report."
+msgstr "Informe o profissional responsável pelo relatório."
+
+#. module: clinical_management_sign_oca
+#: model:ir.model,name:clinical_management_sign_oca.model_sign_oca_request
+msgid "Sign Request"
+msgstr "Solicitação de Assinatura"
+
+#. module: clinical_management_sign_oca
+#: model:ir.model.fields,field_description:clinical_management_sign_oca.field_hospital_clinical_report__sign_request_ids
+msgid "Sign Requests"
+msgstr "Solicitações de Assinatura"
+
+#. module: clinical_management_sign_oca
+#: model:ir.model.fields,field_description:clinical_management_sign_oca.field_hospital_clinical_report__sign_request_count
+msgid "Sign request count"
+msgstr "Qtd. de Solicitações de Assinatura"
+
+#. module: clinical_management_sign_oca
+#: model_terms:ir.ui.view,arch_db:clinical_management_sign_oca.clinical_report_view_form_sign
+msgid "Signature"
+msgstr "Assinatura"
+
+#. module: clinical_management_sign_oca
+#: model_terms:ir.ui.view,arch_db:clinical_management_sign_oca.clinical_report_view_form_sign
+msgid "Signature Requests"
+msgstr "Solicitações de Assinatura"
+
+#. module: clinical_management_sign_oca
+#. odoo-python
+#: code:addons/clinical_management_sign_oca/models/clinical_report.py:0
+msgid "Signature type '%(type)s' requires the '%(module)s' module to be installed."
+msgstr "O tipo de assinatura '%(type)s' exige que o módulo '%(module)s' esteja instalado."
+
+#. module: clinical_management_sign_oca
+#: model:ir.model.fields,field_description:clinical_management_sign_oca.field_hospital_clinical_report__signed_document
+msgid "Signed Clinical Report"
+msgstr "Relatório Clínico Assinado"
+
+#. module: clinical_management_sign_oca
+#: model:ir.model.fields,field_description:clinical_management_sign_oca.field_hospital_clinical_report__signed_document_filename
+msgid "Signed Document Filename"
+msgstr "Nome do Arquivo do Documento Assinado"
+
+#. module: clinical_management_sign_oca
+#. odoo-python
+#: code:addons/clinical_management_sign_oca/models/clinical_report.py:0
+msgid "The 'Healthcare Professional' signature role is missing."
+msgstr "O papel de assinatura 'Profissional de Saúde' está ausente."
+
+#. module: clinical_management_sign_oca
+#. odoo-python
+#: code:addons/clinical_management_sign_oca/models/clinical_report.py:0
+msgid "The professional %(name)s has no linked user or work contact."
+msgstr "O profissional %(name)s não possui usuário ou contato de trabalho vinculado."

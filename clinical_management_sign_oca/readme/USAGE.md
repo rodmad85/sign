@@ -1,6 +1,6 @@
 # Usage
 
-Open a **Clinical Report** in *Draft* state and click **Request Signature**.
+Open a **Clinical Report** in *Draft* state and click **Assinar**.
 
 Odoo renders the report PDF and creates a `sign.oca.request` linked to the
 report, with the responsible professional as signer and the
